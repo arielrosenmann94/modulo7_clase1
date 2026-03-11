@@ -1,6 +1,13 @@
-# Guia de Configuración para Estudiantes
+# Módulo 7 · Clase 1: Menú Digital
+
+**Programa SENCE 2026 · Django y Python**
+_Ejercicio de Conexión a Base de Datos PostgreSQL_
 
 Esta guía explica cómo poner en marcha el proyecto de **Menú Digital** utilizando la arquitectura híbrida (SQLite + PostgreSQL).
+
+## Sobre este repositorio
+
+Este repositorio ha sido creado como material de apoyo y **respuesta oficial al ejercicio de la Clase 1 del Módulo 7** del programa **SENCE 2026**. Su objetivo es servir como referencia para los estudiantes de Django y Python, demostrando cómo conectar una aplicación a una base de datos PostgreSQL externa de solo lectura de forma segura y eficiente.
 
 ## Conceptos Clave
 
